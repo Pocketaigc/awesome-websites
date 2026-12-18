@@ -346,6 +346,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://loretypes.com](https://loretypes.com/) : Six free self-discovery quizzes (aura color, archetype, D&D-style moral alignment, color season, spirit animal, fictional past life). No signup, complete results free, shareable result links. :free:
 
 ## M :
+* [https://maxgrowth.ai/en/research/ai-visibility-test.html](https://maxgrowth.ai/en/research/ai-visibility-test.html) : Free no-signup Generative Engine Optimization (GEO) and AI visibility benchmark tool to test how ChatGPT, Gemini, and Perplexity cite your brand.
 * [https://www.mathway.com](https://www.mathway.com/) : Free math problem solver answers your algebra homework questions with step-by-step explanations.
 * [http://megavn.com](http://megavn.com/) : Download YouTube video, subtitles, channel, playlist for free.
 * [https://minigolfspots.com](https://minigolfspots.com/) : Free directory for finding US mini golf courses and comparing course details, with independent guides and no signup required. :free:
